@@ -1,0 +1,18 @@
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\obj\Debug\BusinessLayer.csproj.AssemblyReference.cache
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\obj\Debug\BusinessLayer.csproj.CoreCompileInputs.cache
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\bin\Debug\ContactsPresentationLayer.dll
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\bin\Debug\ContactsPresentationLayer.pdb
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\bin\Debug\ContactsDataLayer.dll
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\bin\Debug\ContactsDataLayer.pdb
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\obj\Debug\BusinessLayer.csproj.CopyComplete
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\obj\Debug\ContactsPresentationLayer.dll
+D:\HadhoudPath\3tierArch\ContactsPresentationLayer\obj\Debug\ContactsPresentationLayer.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\bin\Debug\ContactsPresentationLayer.dll
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\bin\Debug\ContactsPresentationLayer.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\bin\Debug\ContactsDataLayer.dll
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\bin\Debug\ContactsDataLayer.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\obj\Debug\BusinessLayer.csproj.AssemblyReference.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\obj\Debug\BusinessLayer.csproj.CoreCompileInputs.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\obj\Debug\BusinessLayer.csproj.CopyComplete
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\obj\Debug\ContactsPresentationLayer.dll
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsBusinessLayer\obj\Debug\ContactsPresentationLayer.pdb

@@ -1,0 +1,13 @@
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\obj\Debug\PresentationLayer.csproj.AssemblyReference.cache
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\obj\Debug\PresentationLayer.csproj.SuggestedBindingRedirects.cache
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\obj\Debug\PresentationLayer.csproj.CoreCompileInputs.cache
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\bin\Debug\ContactsConsoleApp.exe.config
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\bin\Debug\ContactsConsoleApp.exe
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\bin\Debug\ContactsConsoleApp.pdb
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\bin\Debug\ContactsPresentationLayer.dll
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\bin\Debug\ContactsDataLayer.dll
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\bin\Debug\ContactsPresentationLayer.pdb
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\bin\Debug\ContactsDataLayer.pdb
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\obj\Debug\PresentationLayer.csproj.CopyComplete
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\obj\Debug\ContactsConsoleApp.exe
+D:\HadhoudPath\3tierArch\ContactsConsoleApp\obj\Debug\ContactsConsoleApp.pdb

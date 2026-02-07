@@ -1,0 +1,12 @@
+D:\HadhoudPath\3tierArch\ContactsDataLayer\bin\Debug\ContactsDataLayer.dll
+D:\HadhoudPath\3tierArch\ContactsDataLayer\bin\Debug\ContactsDataLayer.pdb
+D:\HadhoudPath\3tierArch\ContactsDataLayer\obj\Debug\DataLayer.csproj.AssemblyReference.cache
+D:\HadhoudPath\3tierArch\ContactsDataLayer\obj\Debug\DataLayer.csproj.CoreCompileInputs.cache
+D:\HadhoudPath\3tierArch\ContactsDataLayer\obj\Debug\ContactsDataLayer.dll
+D:\HadhoudPath\3tierArch\ContactsDataLayer\obj\Debug\ContactsDataLayer.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsDataLayer\bin\Debug\ContactsDataLayer.dll
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsDataLayer\bin\Debug\ContactsDataLayer.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsDataLayer\obj\Debug\DataLayer.csproj.AssemblyReference.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsDataLayer\obj\Debug\DataLayer.csproj.CoreCompileInputs.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsDataLayer\obj\Debug\ContactsDataLayer.dll
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsConsole App\ContactsDataLayer\obj\Debug\ContactsDataLayer.pdb

@@ -1,0 +1,17 @@
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\bin\Debug\ContactsDesktopApp.exe.config
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\bin\Debug\ContactsDesktopApp.exe
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\bin\Debug\ContactsDesktopApp.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\bin\Debug\ContactsPresentationLayer.dll
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\bin\Debug\ContactsDataLayer.dll
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\bin\Debug\ContactsPresentationLayer.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\bin\Debug\ContactsDataLayer.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\PresentationLayer.csproj.AssemblyReference.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\PresentationLayer.csproj.SuggestedBindingRedirects.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\ContactsDesktopApp.Properties.Resources.resources
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\PresentationLayer.csproj.GenerateResource.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\PresentationLayer.csproj.CoreCompileInputs.cache
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\PresentationLayer.csproj.CopyComplete
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\ContactsDesktopApp.exe
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\ContactsDesktopApp.pdb
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\ContactsDesktopApp.frmAddEditContact.resources
+D:\Hadhoud Path\Contacts Project on 3 Tier Architecture\ContactsDesktopApp\ContactsPresentationLayer\obj\Debug\ContactsDesktopApp.frmListContacts.resources
